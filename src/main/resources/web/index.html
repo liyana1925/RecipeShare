@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sumac · RecipeShare</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<button class="brand" data-act="home"><svg width="32" height="38" viewBox="0 0 32 38" aria-hidden="true"><path d="M3 35Q17 19 23 3M13 23Q1 22 4 9Q15 12 13 23M15 21Q26 14 31 20Q25 30 15 21M19 12Q15 4 23 1Q28 7 19 12" fill="currentColor" stroke="currentColor" stroke-width="2"/></svg>Sumac</button>
+<nav><button data-act="home" class="active">Discover</button><button data-act="mine">My recipes</button><button data-act="reports">Reports</button></nav>
+<div class="line account"><button id="login" data-act="account">Sign in</button><button class="primary" data-act="create">＋ Add recipe</button></div>
+</div></header>
+<main class="wrap">
+<section id="catalog">
+<div class="headline"><div><div class="kicker">THE COMMUNITY COOKBOOK</div><h1 id="heading">Explore recipes</h1></div>
+<label class="search"><svg viewBox="0 0 24 24" width="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input id="search" aria-label="Search recipes or ingredients" placeholder="Search recipes or ingredients" maxlength="120" type="search"></label></div>
+<div class="line filters"><select id="category" aria-label="Category"><option value="">All categories</option></select><select id="difficulty" aria-label="Difficulty"><option value="">All levels</option><option>Easy</option><option>Medium</option><option>Hard</option></select>
+<button class="muted" data-act="clear" id="clear" hidden>Clear filters</button>
+<span id="count" aria-live="polite"></span><select id="sort" aria-label="Sort by"><option value="latest">Newest first</option><option value="rating">Top rated</option><option value="fast">Shortest time</option><option value="name">Name A–Z</option></select></div>
+<div class="grid" id="cards"></div>
+</section>
+<section id="reports" hidden></section>
+</main>
+<dialog id="modal" aria-labelledby="dialogTitle"><button class="close" aria-label="Close" data-act="close">×</button><div id="content"></div><div id="error" role="alert"></div></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>
